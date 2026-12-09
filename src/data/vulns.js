@@ -422,7 +422,7 @@ export const vulns = [
 
 <p>附：靶场为暗月师傅搭建如想查看更多暗月靶场可移步至公众号！`,
       file: { name: 'ATT&CK实战系列——红队实战（十二）', size: '60 GB', md5: '', sha1: '' },
-      screenshots: [`${SCR_IMG}/2025/11/23/ScreenShot_2025-11-23_085637_997_BODyhh1.png`, `${SCR_IMG}/2025/11/23/ScreenShot_2025-11-23_085701_642.png`, `${SCR_IMG}/2025/11/23/ScreenShot_2025-11-23_091429_313.png`, `${SCR_IMG}/2025/11/23/ScreenShot_2025-11-23_091500_123.png`]
+      screenshots: [`${SCR_IMG}/2025/11/23/image-20251123091831587.png`, `${SCR_IMG}/2025/11/23/image-20251123091943496.png`, `${SCR_IMG}/2025/11/23/image-20251123092005404.png`, `${SCR_IMG}/2025/11/23/image-20251123092018568.png`]
     }
   },
   {
@@ -675,7 +675,7 @@ hostname：win7
 	<li>效果展示</li>
 </ul>`,
       file: { name: 'ATT&CK-红队攻防（八）靶场下载', size: '60 GB', md5: '', sha1: '' },
-      screenshots: [`${SCR_IMG}/2022/10/28/1d9ee27cbf164852a2440daa58916f9f.jpg`, `${SCR_IMG}/2022/10/28/2d9ee27cbf164852a2440daa58916f9f0.jpg`, `${SCR_IMG}/2022/10/28/3d9ee27cbf164852a2440daa58916f9f1.jpg`]
+      screenshots: [`${SCR_IMG}/2022/10/28/1d9ee27cbf164852a2440daa58916f9f.jpg`, `${SCR_IMG}/2022/10/28/88d55bfbc36b445cb022027221297ca0.jpg`, `${SCR_IMG}/2022/10/28/b637a95037f84637ab2e47d67773c54a.jpg`]
     }
   },
   {
@@ -1444,7 +1444,7 @@ hostname：win7
     date: '2019-10-21',
     viewCount: 124875,
     author: 'de1ay',
-    image: `${VULN_IMG}/2019/10/21/topology-2.jpg`,
+    image: `${SCR_IMG}/2019/10/21/topology-1.jpg`,
     summary: '红队实战系列，主要以真实企业环境为实例搭建一系列靶场，通过练习、视频教程、博客三位一体学习。本次红队环境主要Access Token利用、WMI利用、域漏洞利用SMB relay，EWS relay，PTT(PTC)，MS14-068，GPP，SPN利用、黄金票据/白银票据/Sid History/MOF等攻防技术。关于靶场统一登录密码：1qaz@WSX …',
     updateTime: '2023-02-09',
     detail: {
