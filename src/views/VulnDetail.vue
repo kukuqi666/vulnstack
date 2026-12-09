@@ -80,8 +80,8 @@
                 <dd>
                   <ul>
                     <li><b>文件大小:&nbsp;&nbsp;&nbsp;</b> {{ vuln.detail.file.size }}</li>
-                    <li><b>文件MD5:&nbsp;&nbsp;</b> {{ vuln.detail.file.md5 }}</li>
-                    <li><b>文件SHA1:&nbsp;&nbsp;</b> {{ vuln.detail.file.sha1 }}</li>
+                    <li v-if="vuln.detail.file.md5"><b>文件MD5:&nbsp;&nbsp;</b> {{ vuln.detail.file.md5 }}</li>
+                    <li v-if="vuln.detail.file.sha1"><b>文件SHA1:&nbsp;&nbsp;</b> {{ vuln.detail.file.sha1 }}</li>
                     <li>
                       <b>下载地址:&nbsp;&nbsp;&nbsp;</b>
                       <button class="btn btn-primary" @click="showDownload = true">下载</button>
