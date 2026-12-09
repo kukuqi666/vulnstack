@@ -371,7 +371,7 @@ export const vulns = [
 
 <p>附：靶场为知防善攻实验室搭建如想查看更多靶场可移步至知防善攻实验室公众号！`,
       file: { name: 'ATT&CK实战系列——蓝队防御（一）', size: '4 GB', md5: '', sha1: '' },
-      screenshots: [`${SCR_IMG}/2025/11/30/微信图片_2025-11-30_085745_503.png`]
+      screenshots: [`${SCR_IMG}/2025/11/30/wechat-2025-11-30-085745-503.png`]
     }
   },
   {
@@ -1197,7 +1197,7 @@ hostname：win7
 	</li>
 </ul>`,
       file: { name: '红队5', size: '12 GB', md5: '', sha1: '' },
-      screenshots: [`${SCR_IMG}/2020/03/13/WX20200313-1044122x.png`, `${SCR_IMG}/2020/03/13/图片_1.png`, `${SCR_IMG}/2020/03/13/图片_2.png`, `${SCR_IMG}/2020/03/13/图片_3.png`, `${SCR_IMG}/2020/03/13/图片_4.png`, `${SCR_IMG}/2020/03/13/图片_5.png`]
+      screenshots: [`${SCR_IMG}/2020/03/13/WX20200313-1044122x.png`, `${SCR_IMG}/2020/03/13/picture-1.png`, `${SCR_IMG}/2020/03/13/picture-2.png`, `${SCR_IMG}/2020/03/13/picture-3.png`, `${SCR_IMG}/2020/03/13/picture-4.png`, `${SCR_IMG}/2020/03/13/picture-5.png`]
     }
   },
   {
@@ -1297,7 +1297,7 @@ hostname：win7
     date: '2019-11-11',
     viewCount: 92168,
     author: 'licong',
-    image: `${VULN_IMG}/2019/11/11/QQ截图20191111233425.png`,
+    image: `${VULN_IMG}/2019/11/11/qq-shot-20191111233425.png`,
     summary: '基本信息 作者：licong 环境配置 打开虚拟机镜像为挂起状态，第一时间进行快照 …',
     updateTime: '2019-11-11',
     detail: {
@@ -1328,7 +1328,7 @@ hostname：win7
 
 <p>&nbsp;`,
       file: { name: 'ATT&CK3', size: '22 GB', md5: '', sha1: '' },
-      screenshots: [`${SCR_IMG}/2019/11/11/QQ截图20191111232827.png`]
+      screenshots: [`${SCR_IMG}/2019/11/11/qq-shot-20191111232827.png`]
     }
   },
   {
@@ -1444,7 +1444,7 @@ hostname：win7
     date: '2019-10-21',
     viewCount: 124875,
     author: 'de1ay',
-    image: `${VULN_IMG}/2019/10/21/拓拓图.jpg`,
+    image: `${VULN_IMG}/2019/10/21/topology-2.jpg`,
     summary: '红队实战系列，主要以真实企业环境为实例搭建一系列靶场，通过练习、视频教程、博客三位一体学习。本次红队环境主要Access Token利用、WMI利用、域漏洞利用SMB relay，EWS relay，PTT(PTC)，MS14-068，GPP，SPN利用、黄金票据/白银票据/Sid History/MOF等攻防技术。关于靶场统一登录密码：1qaz@WSX …',
     updateTime: '2023-02-09',
     detail: {
@@ -1523,7 +1523,7 @@ allow all tcp ports：10.10.10.0/24</pre>
 
 <p>IP：192.168.111.11OS：Parrot(64)`,
       file: { name: 'ATT&CK红队评估实战靶场二', size: '23 GB', md5: '', sha1: '' },
-      screenshots: [`${SCR_IMG}/2019/10/21/拓扑图.jpg`, `${SCR_IMG}/2019/10/21/red.png`, `${SCR_IMG}/2019/10/21/vm.png`]
+      screenshots: [`${SCR_IMG}/2019/10/21/topology-1.jpg`, `${SCR_IMG}/2019/10/21/red.png`, `${SCR_IMG}/2019/10/21/vm.png`]
     }
   },
   {
@@ -1533,7 +1533,7 @@ allow all tcp ports：10.10.10.0/24</pre>
     date: '2019-10-20',
     viewCount: 269600,
     author: 'hongri',
-    image: `${VULN_IMG}/2019/10/20/微信图片_20191020231450.png`,
+    image: `${VULN_IMG}/2019/10/20/wechat-20191020231450.png`,
     summary: '红队实战系列，主要以真实企业环境为实例搭建一系列靶场，通过练习、视频教程、博客三位一体学习。另外本次实战完全模拟ATT&CK攻击链路进行搭建，开成完整闭环。后续也会搭建真实APT实战环境，从实战中成长。关于环境可以模拟出各种各样实战路线，目前给出作者实战的一套攻击实战路线如下，虚拟机所有统一密码：hongrisec@2019： …',
     updateTime: '2025-10-10',
     detail: {
@@ -1582,7 +1582,7 @@ allow all tcp ports：10.10.10.0/24</pre>
 <p>七、痕迹清理<br />
 25、日志清理`,
       file: { name: 'ATT&CK红队评估实战靶场', size: '13 GB', md5: '', sha1: '' },
-      screenshots: [`${SCR_IMG}/2019/10/20/绘图2.png`, `${SCR_IMG}/2019/10/20/绘图3.png`, `${SCR_IMG}/2019/10/20/微信图片_20191020220847.png`, `${SCR_IMG}/2019/10/21/微信截图_20191021101244.png`, `${SCR_IMG}/2019/10/21/微信截图_20191021101439.png`]
+      screenshots: [`${SCR_IMG}/2019/10/20/diagram-2.png`, `${SCR_IMG}/2019/10/20/diagram-3.png`, `${SCR_IMG}/2019/10/20/wechat-20191020220847.png`, `${SCR_IMG}/2019/10/21/wechat-shot-20191021101244.png`, `${SCR_IMG}/2019/10/21/wechat-shot-20191021101439.png`]
     }
   }
 ]
